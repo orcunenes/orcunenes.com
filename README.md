@@ -1,18 +1,30 @@
-# React + Vite
+# orcunenes.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio site: a single-page React app in English, Turkish and German, with light and dark themes.
 
-Currently, two official plugins are available:
+## Built with
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React 19, React Router 7, Tailwind CSS 4, Vite 7
 
-## React Compiler
+## Run it
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+You need Node.js 20.19 or later.
 
-Note: This will impact Vite dev & build performances.
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+| Command | What it does |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the site into `dist/` |
+| `npm run preview` | Serves the built site locally |
+| `npm run lint` | Runs ESLint |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Where things are
+
+- `src/i18n/translations.js`: home page text in all three languages
+- `src/data/projects.js`: the project list
+- `src/pages/`: pages
+- `src/components/`: navbar, footer, language and theme toggles

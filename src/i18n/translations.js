@@ -38,7 +38,7 @@ export const translations = {
         title: 'E-commerce Platform',
         desc: 'Custom online store with payment processing and inventory management',
       },
-      willBeAdded: 'Will be added',
+      viewCode: 'View code',
     },
     experience: {
       ttg: {
@@ -102,7 +102,7 @@ export const translations = {
         title: 'E-ticaret Platformu',
         desc: 'Ödeme işleme ve envanter yönetimi ile özel online mağaza',
       },
-      willBeAdded: 'Eklenecek',
+      viewCode: 'Kodu gör',
     },
     experience: {
       ttg: {
@@ -166,7 +166,7 @@ export const translations = {
         title: 'E-Commerce-Plattform',
         desc: 'Maßgeschneiderter Online-Shop mit Zahlungsabwicklung und Bestandsverwaltung',
       },
-      willBeAdded: 'Wird hinzugefügt',
+      viewCode: 'Code ansehen',
     },
     experience: {
       ttg: {

@@ -1,4 +1,5 @@
 import { translations } from '../i18n/translations'
+import { projects } from '../data/projects'
 
 export default function Home({ lang = 'en' }) {
   const t = translations[lang]
@@ -124,17 +125,16 @@ export default function Home({ lang = 'en' }) {
       <section id="portfolio" className="pb-16 border-t border-zinc-200 pt-16 dark:border-zinc-800">
         <h2 className="text-3xl font-bold mb-6">{t.sections.moreProjects}</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[
-            t.projects.willBeAdded,
-            t.projects.willBeAdded,
-            t.projects.willBeAdded,
-            t.projects.willBeAdded,
-            t.projects.willBeAdded,
-            t.projects.willBeAdded
-          ].map((desc, i) => (
-            <article key={i} className="group rounded-xl border border-zinc-200 p-5 shadow-sm bg-white/80 backdrop-blur dark:border-zinc-700 dark:bg-zinc-900/40 hover:shadow-md hover:border-violet-300 dark:hover:border-violet-700 transition">
-              <div className="aspect-video rounded-lg bg-gradient-to-br from-violet-100 to-sky-100 dark:from-violet-900/20 dark:to-sky-900/20 mb-3"></div>
-              <p className="text-sm text-zinc-600 dark:text-zinc-300">{desc}</p>
+          {projects.map((p) => (
+            <article key={p.slug} className="group flex flex-col rounded-xl border border-zinc-200 p-5 shadow-sm bg-white/80 backdrop-blur dark:border-zinc-700 dark:bg-zinc-900/40 hover:shadow-md hover:border-violet-300 dark:hover:border-violet-700 transition">
+              <h3 className="font-semibold mb-1 group-hover:text-violet-600 transition">{p.title}</h3>
+              <p className="text-sm text-zinc-600 dark:text-zinc-300 mb-3">{p.summary[lang] ?? p.summary.en}</p>
+              <div className="flex flex-wrap gap-1.5 mb-4">
+                {p.tags.map((tag) => (
+                  <span key={tag} className="text-xs px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300">{tag}</span>
+                ))}
+              </div>
+              <a href={p.repo} target="_blank" rel="noreferrer" className="mt-auto text-sm font-medium text-violet-600 hover:underline dark:text-violet-400">{t.projects.viewCode} →</a>
             </article>
           ))}
         </div>

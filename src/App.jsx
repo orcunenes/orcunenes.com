@@ -8,8 +8,6 @@ import About from './pages/About.jsx'
 import Blog from './pages/Blog.jsx'
 import BlogDetail from './pages/BlogDetail.jsx'
 import Knowledge from './pages/Knowledge.jsx'
-import AdminLogin from './pages/admin/Login.jsx'
-import AdminDashboard from './pages/admin/Dashboard.jsx'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 
@@ -22,14 +20,12 @@ function App() {
       <main className="pb-12">
         <Routes>
           <Route path="/" element={<Home lang={lang} />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/projects/:slug" element={<ProjectDetail />} />
+          <Route path="/projects" element={<Projects lang={lang} />} />
+          <Route path="/projects/:slug" element={<ProjectDetail lang={lang} />} />
           <Route path="/about" element={<About />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogDetail />} />
           <Route path="/knowledge" element={<Knowledge />} />
-          <Route path="/admin/login" element={<AdminLogin />} />
-          <Route path="/admin" element={<AdminDashboard />} />
           <Route path="*" element={<div style={{ padding: 24 }}>Not Found</div>} />
         </Routes>
       </main>
